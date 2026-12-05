@@ -102,6 +102,11 @@ Check with `netsh int udp show global`, which should show **Receive Offload Stat
 - Going from an online race to Career mode and then to an Exhibition race may run out of memory.
 - Not every track has been thoroughly tested.
 
+## Special Thanks
+
+- xCrISTiAhNx and Ramiro of https://ps2online.com/ for enabling OpenSpy support and testing
+- [littlejug7964](https://github.com/littlejug7964) for inspiring this project and testing
+
 ## Disclaimer
 
 This is an unofficial fan project, not affiliated with or endorsed by the game's publisher or developer, Sony, or GameSpy. You need your own legally obtained copy of the game.
