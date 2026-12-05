@@ -105,7 +105,7 @@ Check with `netsh int udp show global`, which should show **Receive Offload Stat
 ## Special Thanks
 
 - xCrISTiAhNx and Ramiro of https://ps2online.com/ for enabling OpenSpy support and testing
-- [littlejug7964](https://github.com/littlejug7964) for inspiring this project and testing
+- [littlejug7964](https://github.com/littlejug7964) and Demon27248 for inspiring this project and testing
 - [chc](https://github.com/chc), [NicknineTheEagle](https://github.com/NicknineTheEagle), and [senneschall](https://github.com/senneschall) for their work on OpenSpy
 
 
