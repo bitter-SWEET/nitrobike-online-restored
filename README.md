@@ -5,7 +5,7 @@ Turns your own rip of **Nitrobike (USA)** (`SLUS-21738`) into the online-restore
 > [!NOTE]
 > This patch contains **no** game files and **no** Sony code. The PS2 network modules the game needs must be supplied from **your own** copies of other PS2 games ([step 2](#step-2--add-the-network-modules)).
 
-## What's in v49
+## What's in the patch
 
 - Online mode switched back on in the Multiplayer menu
 - Stable joining, hosting and leaving games
@@ -79,7 +79,7 @@ Write each file into the patched ISO at byte offset **LBA × 2048**.
 ## Playing online
 
 - **DNS:** `45.7.228.197` (in the PS2 network settings, or in PCSX2)
-- **Everyone in a lobby must be on v49.** Older builds disagree about the countdown and player-status messages.
+- **Everyone in a lobby must be on the same patch version.** Older builds disagree about the countdown and player-status messages.
 
 ### PCSX2
 
