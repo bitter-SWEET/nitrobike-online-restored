@@ -111,4 +111,4 @@ Check with `netsh int udp show global`, which should show **Receive Offload Stat
 
 ## Disclaimer
 
-This is an unofficial fan project, not affiliated with or endorsed by the game's publisher or developer, Sony, or GameSpy. You need your own legally obtained copy of the game.
+This is an unofficial fan project, not affiliated with or endorsed by the game's publisher or developer, Sony, or GameSpy. You must supply your own legally obtained copy of the game.
