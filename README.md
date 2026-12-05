@@ -1,4 +1,4 @@
-# Nitrobike (USA) — PS2Online Restored v49
+# Nitrobike (USA) — PS2Online Restored
 
 Turns your own rip of **Nitrobike (USA)** (`SLUS-21738`) into the online-restored version for PS2Online.
 
