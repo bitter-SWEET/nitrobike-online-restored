@@ -98,7 +98,7 @@ Check with `netsh int udp show global`, which should show **Receive Offload Stat
 ## Known issues
 
 - Account creation does not work and needs further investigation.
-- Features that rely on accounts, such as leaderboards, don't work yet.
+- Features that rely on accounts, such as leaderboards, also do not work.
 - Going from an online race to Career mode and then to an Exhibition race may run out of memory.
 - Not every track has been thoroughly tested.
 
